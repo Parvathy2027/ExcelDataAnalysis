@@ -4,6 +4,6 @@
 - Used Excel functions
 
 ## Assignment 2: Data Cleaning and Transformation
-- Data Analysis in Excel
+- Applying data Cleaning and Transformation Operations
 - Used Excel Operations
 ![](Images/DA.png)
