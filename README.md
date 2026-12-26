@@ -3,7 +3,7 @@
 - Data Exploration in Excel
 - Used Excel functions
 
-## Assignment 2: Excel Analysis
+## Assignment 2: Data Cleaning and Transformation
 - Data Analysis in Excel
 - Used Excel Operations
 ![](Images/DA.png)
