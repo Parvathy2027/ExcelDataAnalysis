@@ -6,4 +6,4 @@
 ## Assignment 2: Excel Analysis
 - Data Analysis in Excel
 - Used Excel Operations
-[](Images/DA.png)
+![](Images/DA.png)
